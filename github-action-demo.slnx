@@ -2,5 +2,5 @@
   <Project Path="User.API/User.API.csproj" />
   <Project Path="User.Models/User.Models.csproj" />
   <Project Path="User.Services/User.Services.csproj" />
-  <Project Path="Users.Test/Users.Test.csproj" />
+  <Project Path="User.Test/User.Test.csproj" />
 </Solution>
