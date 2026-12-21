@@ -3,7 +3,7 @@ using User.Models;
 
 public class UserService : IUserService
 {
-    public List<Models.User> GetAllUsers()
+    public List<User> GetAllUsers()
     { 
         var users = new List<User>();
         users.Add(new User { Id = 1, Username = "user1", Password = "password1" });
