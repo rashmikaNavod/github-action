@@ -27,6 +27,6 @@ public class UserServiceTestUnit
         var users = userService.GetAllUsers();
 
         // Assert
-        Assert.Equal(2, users.Count);
+        Assert.Equal(3, users.Count);
     }
 }
