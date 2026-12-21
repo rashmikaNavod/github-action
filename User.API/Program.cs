@@ -1,3 +1,5 @@
+using User.Services;
+
 namespace github_action_demo;
 
 public class Program
@@ -11,6 +13,7 @@ public class Program
         builder.Services.AddControllers();
         // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
         builder.Services.AddOpenApi();
+        builder.Services.AddSingleton<IUserService, UserService>();
 
         var app = builder.Build();
 
